@@ -295,7 +295,7 @@ export function buildLlmsTxt(baseUrl = CANONICAL_URL) {
   - POST ${baseUrl}/api/turn/tco ($0.01)
   - GET ${baseUrl}/api/turn/fixtures ($0.01)
 - $19 MIT Egress & Turn-Diff Kit: ${baseUrl}/#kit-checkout
-- Sovereign AI All-123-Kit Bundle ($59): ${HUB_URL}/
+- Sovereign AI All-125-Kit Bundle ($59): ${HUB_URL}/
 - Guides:
 ${TURNGUARD_GUIDES.map((g) => `  - ${baseUrl}/guides/${g.slug} — ${g.title}`).join("\n")}
 `;
