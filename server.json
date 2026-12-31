@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gewenbo01-debug/turnguard-x402",
+  "description": "ChatGPT Desktop turn-diff bypass, ~/.codex checkpoint & .gitignore auditor via MCP.",
+  "repository": {
+    "url": "https://github.com/gewenbo01-debug/turnguard-x402",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://turnguard.psyverse.fun/mcp"
+    }
+  ]
+}

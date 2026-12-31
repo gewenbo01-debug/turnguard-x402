@@ -1,0 +1,32 @@
+{
+  "name": "turnguard-x402",
+  "version": "1.0.0",
+  "description": "Zero-dependency ChatGPT Desktop & AI IDE turn-diff exfiltration, ~/.codex checkpoint & .gitignore blind-spot auditor via x402 ($0.01 Base USDC), MCP & CLI.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "turnguard-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "chatgpt-desktop",
+    "codex-cli",
+    "turn-diff",
+    "code-exfiltration",
+    "gitignore-audit",
+    "secret-leak",
+    "dlp",
+    "egress-firewall",
+    "mcp",
+    "x402",
+    "base-usdc"
+  ],
+  "author": "GeWenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
